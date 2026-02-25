@@ -1,0 +1,24 @@
+
+²
+java:S1319"jThe type of "inventario" should be an interface such as "List" rather than the implementation "ArrayList".(ÌÜÜÃşÿÿÿÿ8»È°ı2J$5527b971-c211-4ede-87ed-6eb2650ae3af
+³
+java:S1319"pThe return type of this method should be an interface such as "List" rather than the implementation "ArrayList".(“ÊæÏ8»È°ı2J$64c568f7-e16a-4a70-8be2-1066dfc623f9
+²
+java:S1319"jThe type of "inventario" should be an interface such as "List" rather than the implementation "ArrayList".(İè­øÿÿÿÿ8ëŞ£ˆ2J$97744946-dcae-4ee8-8148-3986c52dd783
+ˆ	java:S107"AConstructor has 9 parameters, which is greater than 7 authorized.(ÌÜÜÃşÿÿÿÿ8ıŞ£ˆ2J$29cd530f-efbe-432b-8f95-992c6477f089
+…
+java:S6201D"BReplace this instanceof check and cast with 'instanceof Arma arma'(ÔÄÓ÷8ôÈ°ı2J$d50d1372-3652-46e6-a040-b64d18829a74
+m	java:S106N"+Replace this use of System.out by a logger.(±³Ğ³8öÈ°ı2J$70603387-0699-4a62-a879-f73d666b752d
+}
+java:S1161T":Add the "@Override" annotation above this method signature(¦è·ñ8Ô€ÁŒ2J$bea9697c-ffe7-40da-bcc9-77efa6e2ee0c
+m	java:S106U"+Replace this use of System.out by a logger.(•à§Š8øÈ°ı2J$dfe5e1af-7293-4316-9d22-b442d98b6202
+r	java:S106X"+Replace this use of System.out by a logger.(ì–ó¡úÿÿÿÿ8øÈ°ı2J$1c911fda-a170-42ba-84fa-c961069e52e4
+™
+java:S6201a"VReplace this instanceof check and cast with 'instanceof ObjetoCurativo objetoCurativo'(ú×Ä‰8ûÈ°ı2J$2e324923-b912-4df0-8f97-ae20e32f3138
+
+java:S1155g">Use isEmpty() to check whether the collection is empty or not.(œÀ8ıÈ°ı2J$9ae4bce5-573d-4742-a0e7-9900115afe30
+y
+java:S1751l"6Remove this "return" statement or make it conditional.(ûÁİ…8É°ı2J$ec84ec47-ae6d-4447-a517-ec4c18849f19
+h
+java:S3457o"%String contains no format specifiers.(ğğ”8‚É°ı2J$94a59bb4-6391-4449-becc-622b57066757
+m	java:S106o"+Replace this use of System.out by a logger.(ğğ”8ƒÉ°ı2J$a1a56c53-affd-409c-a815-d63edddd5f9c

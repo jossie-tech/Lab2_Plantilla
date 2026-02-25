@@ -1,0 +1,55 @@
+
+£
+java:S1192"[Define a constant instead of duplicating this literal "*** Fin de la batalla. ***" 4 times.(ù¹ìúÿÿÿÿ8§Ü½‰2J$d212aba5-ba54-4296-916a-c4b9116c25e4
+•
+java:S3776"RRefactor this method to reduce its Cognitive Complexity from 60 to the 15 allowed.(Çµí‘8á¾Ìˆ2J$73768aa4-fc31-40db-980c-c16118da325f
+m	java:S106"+Replace this use of System.out by a logger.(ä×®ä8ã¾Ìˆ2J$b37b31ca-24d1-460d-bdf2-c02e8af5b4c2
+r	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ã¾Ìˆ2J$7ed7a161-d14f-43f8-93a9-bd3de8f9a7fa
+r	java:S106	"+Replace this use of System.out by a logger.(Û¬ñĞÿÿÿÿÿ8ã¾Ìˆ2J$fd3e37c0-229b-4c0c-9e44-b5f16f4611a1
+r	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ç¾Ìˆ2J$5b9dd2b1-e3fe-46df-9246-7223f40ed7c5
+r	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ç¾Ìˆ2J$1c97967e-e8bd-43ee-8971-6c3b6d3d04a2
+m	java:S106"+Replace this use of System.out by a logger.(üéÂ8ç¾Ìˆ2J$7f4b9e55-2bff-4a4d-8fdc-93636d04dc01
+m	java:S106"+Replace this use of System.out by a logger.(µ¡ÜÈ8ç¾Ìˆ2J$b1c451ca-45ac-4127-8ab5-d73cf6250b3b
+l	java:S106"+Replace this use of System.out by a logger.(‚ğ”8ç¾Ìˆ2J$073f24f3-ef79-4458-9127-97718790d3e4
+m	java:S106"+Replace this use of System.out by a logger.(»à×˜8è¾Ìˆ2J$4a82d587-9742-4f57-aca7-aa6fd9302b78
+r	java:S106"+Replace this use of System.out by a logger.(İ™Ëñøÿÿÿÿ8è¾Ìˆ2J$caf75e97-6bb8-454c-8456-8e3402963aa4
+r	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8è¾Ìˆ2J$2e87bfd3-9c69-49cd-85c0-a02e20145c8d
+r	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ê¾Ìˆ2J$3f57f6ce-65e1-4982-9cdc-96df3fe73ada
+i	java:S131%""Add a default case to this switch.(µŒ›áøÿÿÿÿ8ê¾Ìˆ2J$06aa6df1-0c4e-4440-bc17-f7b91d34ce73
+r	java:S106'"+Replace this use of System.out by a logger.(÷§ÙÄøÿÿÿÿ8ê¾Ìˆ2J$74f908d9-0e8a-41d2-b798-18d65157b731
+m	java:S106+"+Replace this use of System.out by a logger.(´òÛ­8ê¾Ìˆ2J$9bb52301-b2e7-42af-921c-2f0a57fd9090
+m	java:S106/"+Replace this use of System.out by a logger.(³¾ªñ8ê¾Ìˆ2J$b274a89d-bc32-444f-af28-55e2d047d098
+m	java:S1063"+Replace this use of System.out by a logger.(˜Òèÿ8ë¾Ìˆ2J$ac2f76bd-d8db-4960-9837-f16dbe9c2d82
+m	java:S1068"+Replace this use of System.out by a logger.(£ê«ê8ë¾Ìˆ2J$a923b710-13f1-43f6-8098-6d45b0383ce6
+r	java:S106;"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ë¾Ìˆ2J$1b3f7e29-bfc4-4b9d-a112-24f840e3c2ba
+m	java:S106<"+Replace this use of System.out by a logger.(â¸Û¶8ì¾Ìˆ2J$a01e9a49-ad2e-4bff-a0c6-1cf49adf2102
+r	java:S106="+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ì¾Ìˆ2J$8cd56c69-0749-49a9-a783-f4ba500e1920
+m	java:S106A"+Replace this use of System.out by a logger.(ÆÀûı8ì¾Ìˆ2J$1e350548-4f21-4b20-8bb4-b958d050bba0
+m	java:S106D"+Replace this use of System.out by a logger.(¥ò—·8í¾Ìˆ2J$76b1578e-2abd-4e25-8466-3e9cef621d1c
+r	java:S106E"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8í¾Ìˆ2J$4fe8e0c1-5958-4bf4-bb78-c7698ec6ca36
+r	java:S106G"+Replace this use of System.out by a logger.(ğÛ¢×şÿÿÿÿ8í¾Ìˆ2J$6ef4d2d4-26ee-4d29-8259-12cfab571057
+r	java:S106J"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8í¾Ìˆ2J$95be155c-5024-4101-a324-741015e47a84
+m	java:S106N"+Replace this use of System.out by a logger.(µ„ô¢8î¾Ìˆ2J$1b3bd310-c88f-4a16-9d05-cbf6e4bcc543
+m	java:S106Q"+Replace this use of System.out by a logger.(§„¸×8ï¾Ìˆ2J$e0e989b2-541e-4dd0-80f9-f040536c170a
+m	java:S106U"+Replace this use of System.out by a logger.(§„¸×8ï¾Ìˆ2J$1cc6f79a-8720-46d5-869f-275011cba086
+m	java:S106X"+Replace this use of System.out by a logger.(µ„ô¢8ğ¾Ìˆ2J$1e8ef2a3-bc65-49a3-961b-9e591a8b7b70
+r	java:S106b"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ğ¾Ìˆ2J$f5513b67-95a5-4c2f-8f01-4c6a83e18dc4
+m	java:S106c"+Replace this use of System.out by a logger.(—´“8ğ¾Ìˆ2J$ce8b9453-04fa-44d7-99f8-5ae4db9df348
+r	java:S106l"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ñ¾Ìˆ2J$ad7a9af2-18ac-4c68-8c5f-5ead8ef494e2
+m	java:S106m"+Replace this use of System.out by a logger.(ÆÀûı8ñ¾Ìˆ2J$2aa95ac9-efb0-444b-8e3f-422086000fba
+r	java:S106s"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ñ¾Ìˆ2J$4472b78d-db63-41d1-bdcd-c1db22966a8b
+r	java:S106"+Replace this use of System.out by a logger.(ù¹ìúÿÿÿÿ8ò¾Ìˆ2J$78c44048-a6d1-4ec9-aea7-607569db7b6a
+n	java:S106€"+Replace this use of System.out by a logger.(ÆÀûı8ò¾Ìˆ2J$8207935b-bd3b-4399-9f3a-94d8e6d779c9
+s	java:S106‚"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8ò¾Ìˆ2J$af31e443-f796-414d-95b9-012437d15c07
+s	java:S106…"+Replace this use of System.out by a logger.(ÎÌá ùÿÿÿÿ8ó¾Ìˆ2J$8deb83d5-dcc5-4d86-877c-6be7f8cb98ba
+s	java:S106‡"+Replace this use of System.out by a logger.(ù¹ìúÿÿÿÿ8ó¾Ìˆ2J$673a7def-3da0-4d5f-a201-1a32d256e436
+n	java:S106"+Replace this use of System.out by a logger.(‡Î‚8ó¾Ìˆ2J$0717e063-da21-416e-a08c-49f4f6efc233
+n	java:S106"+Replace this use of System.out by a logger.(÷²8ÎˆÓˆ2J$a13bb4a8-ae2a-457b-9cb2-59eeb940d7c5
+n	java:S106‘"+Replace this use of System.out by a logger.(ÆÀûı8ïæ¿‰2J$f3587709-2142-4cb9-838a-580046bb989c
+s	java:S106¡"+Replace this use of System.out by a logger.(ù¹ìúÿÿÿÿ8³¥Á‰2J$94429ffe-07de-4573-88a1-dadcb5729447
+n	java:S106¢"+Replace this use of System.out by a logger.(ÆÀûı8¾¤Â‰2J$fc0d31d8-73ae-467e-8018-44505d5aa862
+s	java:S106¤"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8µ Ã‰2J$1f2f5884-bb2c-441e-a7db-44c0f5fa2593
+s	java:S106§"+Replace this use of System.out by a logger.(ÎÌá ùÿÿÿÿ8‹ÉÕ‰2J$c7b43429-edb3-4ce1-8847-645f5aec9cca
+s	java:S106©"+Replace this use of System.out by a logger.(ù¹ìúÿÿÿÿ8±„Ö‰2J$06f94ed9-bfbd-44b2-b27d-820a95001559
+Š
+java:S6541"ÆA "Brain Method" was detected. Refactor it to reduce at least one of the following metrics: LOC from 147 to 64, Complexity from 25 to 14, Nesting Level from 5 to 2, Number of Variables from 17 to 6.(Çµí‘8ô¾Ìˆ2J$21efd4b5-788f-4459-94f2-58672e0c408b
